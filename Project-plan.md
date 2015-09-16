@@ -26,10 +26,10 @@ Bolot will assign the tasks to team member based on each one's skills. Laura, Si
 
 ## Scope
 
-#1. Every team member should have access to every environment
-#2  Every team member should read about Open Street Map
-#3  Development environment should be set up
-#4  API document must be written using Swagger format
-#5  API must be tested
+1. Every team member should have access to every environment
+2  Every team member should read about Open Street Map
+3  Development environment should be set up
+4  API document must be written using Swagger format
+5  API must be tested
 
 
