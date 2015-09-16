@@ -1,11 +1,12 @@
-Roles
+## Roles
 Going to use Scrum method
+
 Project owner: Lauri Liivamägi
 
 
 
-Communication
+## Communication
 We have made a skype group and using it to contact each other and the client.
 
-Work process
+## Work process
 
