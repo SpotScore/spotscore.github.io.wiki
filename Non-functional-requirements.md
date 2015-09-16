@@ -1,12 +1,17 @@
 
-#architectural choices listing
-
+##Architectural choices
 1. OSM (open street map)
 2. MongoDB
 3. PostgreSQL + PostGIS
 4. Node.js
 
-#Other tools:
+##Libraries
+1. Express.js  - API building
+2. Graphhopper  -  routing
+3. Nominatim - geocode / reverse geocode
+4. Mocha   -  Tests
+
+##Other tools
 1. Amazon EC2
 2. Docker, Docker Hub - https://hub.docker.com/r/spotscore/spotscore/ 
 3. Travis CI - https://travis-ci.org/SpotScore/spotscore 
