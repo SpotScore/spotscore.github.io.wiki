@@ -1,12 +1,12 @@
 
- architectural choices listing
+#architectural choices listing
 
 1. OSM (open street map)
 2. MongoDB
 3. PostgreSQL + PostGIS
 4. Node.js
 
-Other tools:
+#Other tools:
 1. Amazon EC2
 2. Docker, Docker Hub - https://hub.docker.com/r/spotscore/spotscore/ 
 3. Travis CI - https://travis-ci.org/SpotScore/spotscore 
