@@ -21,4 +21,4 @@
 7. Postmarkapp - transactional e-mail
 8. Swagger - API docs - http://editor.swagger.io/#/  + Swagger UI
 9. Bitnami - https://bitnami.com/docker 
-10.  Osmosis - https://wiki.openstreetmap.org/wiki/Osmosis või OSM2PGSQL - https://github.com/openstreetmap/osm2pgsql 
+10.  Osmosis - https://wiki.openstreetmap.org/wiki/Osmosis or OSM2PGSQL - https://github.com/openstreetmap/osm2pgsql 
