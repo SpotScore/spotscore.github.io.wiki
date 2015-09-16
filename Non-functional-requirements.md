@@ -7,6 +7,8 @@
 4. Node.js
 
 Other tools:
+1. first
+1. second
 1. Amazon EC2
 2. Docker, Docker Hub - https://hub.docker.com/r/spotscore/spotscore/ 
 3. Travis CI - https://travis-ci.org/SpotScore/spotscore 
