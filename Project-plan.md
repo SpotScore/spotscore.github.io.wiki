@@ -22,7 +22,7 @@ The customer will check our progress by looking at the tasks in Trello and Toggl
 
 There will be an API document (using Swagger format) which will be clarified. Then some tests will be implemented and the code for service. If all tests pass, it meets the criterion.
 
-Bolot will assign the tasks to team member based on each one's skills. Laura, Silver and Rando will implement the tasks. The test play a vital role in projects. The tests are written first. We'll follow TDD approach. The code review will be done in github by Lauri. Once the task is implemented, tests are implemented and functionality is working, it can be presented to our customer. The feedback will gathered after each Sprint. The task is done when in Trello somebody finishes the tasks and the functionality is covered by tests.
+Bolot will assign the tasks to team member based on each one's skills. Laura, Silver and Rando will implement the tasks. The test play a vital role in projects. The tests are written first. We'll follow TDD approach. The code review will be done in github by Lauri. Once the task is implemented, tests are implemented and functionality is working, it can be presented to our customer. The feedback will gathered after each Sprint. The task is done when in github somebody finishes the issue and the functionality is covered by tests.
 
 ## Scope
 
