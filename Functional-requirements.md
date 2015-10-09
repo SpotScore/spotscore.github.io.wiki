@@ -30,6 +30,7 @@ SpotScore API is simplifying the usage of OpenStreetMap data - it takes care of 
   Draw straight line to the POI
 
 Needed SpotScore API capabilities:
+
 1. GET /objects/?location={X,Y}&?address={user input}&?categories={A, B, C, ...}&?bbox={x1,y1,x2,y2}&?radius={some amount of meters}
 
 Limitations:
