@@ -28,22 +28,26 @@ Bolot will assign the tasks to team member based on each one's skills. Laura, Si
 
 2nd iteration
 
-Set up development environment. Environment includes Docker containers (NodeJS and MongoDB). In subsequent iterations, those container can be ran in any computer. Two container must be linked so they could work with each other.
+**Set up development environment.** Environment includes Docker containers (NodeJS and MongoDB). In subsequent iterations, those container can be ran in any computer. Two container must be linked so they could work with each other.
 
-Make SpotScore API specification. API should be specified to provide necessary functionality. It should show map. Maps should be available in 3 different categories. Satellite, Ordinary and Mixed
+**Make SpotScore API specification.** API should be specified to provide necessary functionality. It should show map. Maps should be available in 3 different categories. Satellite, Ordinary and Mixed
 
-Buld Demo app prototype in HTML/CSS. Prototype should consist of 4 pages. 1st Page shows default map. 2nd page shows three types of map. 3rd page shows radius and necessary points of interests. 4th page shows distance
+**Buld Demo app prototype in HTML/CSS.** Prototype should consist of 4 pages. 1st Page shows default map. 2nd page shows three types of map. 3rd page shows radius and necessary points of interests. 4th page shows distance
 
-Tests. Test must be written in order to check if functionality is set correctly. In other words, it is important check if API responds correctly. 
+**Tests.** Test must be written in order to check if functionality is set correctly. In other words, it is important check if API responds correctly. 
 
 3rd iteration
 
-Integrate an app with GPS. On the lower edge there will be a GPS icon that will turn on the GPS and provide the location of the user. On the background there will be a map where the user can mark his location or his LOI. The app should choose a region so the search would not be that complex and time-consuming.
+**Integrate an app with GPS.** On the lower edge there will be a GPS icon that will turn on the GPS and provide the location of the user. On the background there will be a map where the user can mark his location or his LOI. The app should choose a region so the search would not be that complex and time-consuming.
 
-List of categories implemented. There will be a list of categories (of POI’s) from which the user can choose from. And also there will be a category search with tags. There will be a service providing the categories
+**List of categories implemented.** There will be a list of categories (of POI’s) from which the user can choose from. And also there will be a category search with tags. There will be a service providing the categories
 
-Increase the functionality of POI's. Next to the map is a list of the results (POI’s with the object name, category and distance from LOI). When user clicks on a result from the list, both the list entry and the location on map should be highlighted.
+**Increase the functionality of POI's.** Next to the map is a list of the results (POI’s with the object name, category and distance from LOI). When user clicks on a result from the list, both the list entry and the location on map should be highlighted.
+
+**Tests.** Test must be written in order to check if the functionality is set correctly. It should check if the list of categories are correct. 
 
 4th Iteration
 
-Show route. At final stage the app should draw route to the POI of an object. The functionality should enhanced as well. It should be able to add new vertices to the line and move vertex to new location. 
+**Show route.** At final stage the app should draw route to the POI of an object. The functionality should enhanced as well. It should be able to add new vertices to the line and move vertex to new location. 
+
+**Tests.** Test must be written in order to check if the functionality is set correctly. It should check if vertices are added correctly and if vertices can be moved.
