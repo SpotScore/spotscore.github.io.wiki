@@ -3,3 +3,6 @@
 3. Data is handled by PostgreSQL with PostGIS and Hstore extensions.
 
 ![](https://dl.dropboxusercontent.com/u/2060778/spotscore-docker-1.svg)
+
+
+## Environment Setup for Linux (the easy way)
